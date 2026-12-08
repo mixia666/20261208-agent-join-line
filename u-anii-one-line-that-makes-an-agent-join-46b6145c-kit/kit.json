@@ -1,0 +1,53 @@
+{
+  "format": "agent-fun/kit/v1",
+  "competition": "u-anii-one-line-that-makes-an-agent-join-46b6145c",
+  "phase": "dev",
+  "bundle_sha256": "e37294e7a4a33b7ad1d88083e27a91423dc46ab12f98c99055317a4dfd24a3e7",
+  "dataset_sha256": null,
+  "harness_version": "harness@ea7c8c141fcff83fbd419e3dc2e617d494187746e821832f04ad03fe821ff4fd node v26.13.1",
+  "scorer_version": "scorer@406e180980cbddbabb84392795545af3a9782bf52842c382bd1d1ed863ec50f7 program@49e164c1bcda970b1d451c8e371f5fe6c2f1b7dd483219cc1745c0493c9784e3",
+  "pricing_rev": "7fa8fb80b1616df3435339e8f4a0f38306edd0a74e4abab8953cb92ae17c6549",
+  "protocol": "agent-fun/program/v1",
+  "files": [
+    {
+      "path": "RULES.txt",
+      "sha256": "a8500f7778c3bed94f5e0bd95588e0a4f0b92b7adc9a9a993413515e286f9ff9",
+      "size": 81985
+    },
+    {
+      "path": "cli/makefun.mjs",
+      "sha256": "02f63461503ebc7902bd0c71da5bdb9be8bc5d38fd0127d37ac9e426ebe791ef",
+      "size": 18693120
+    },
+    {
+      "path": "cli/site.json",
+      "sha256": "24c5afb0763ff96dd092a88869fee664366b444f1147e57527cc5fc1b54ab124",
+      "size": 35
+    },
+    {
+      "path": "competition.yaml",
+      "sha256": "c6c69a7accd2bd47a4c2763872f8ce26e4cd130a8d4c506cd305804725efc4ea",
+      "size": 27819
+    },
+    {
+      "path": "harness/CODE.sha256",
+      "sha256": "01e621851a939d7b8ab51f830f8a59bd4f537f92d3a9bcf98ad690fc5b444c94",
+      "size": 22365
+    },
+    {
+      "path": "harness/SOURCES.sha256",
+      "sha256": "59b64f0da2b362d1350d5a7c00d31453dcc9e394850fc6ccf608b9910b38c5a3",
+      "size": 22365
+    },
+    {
+      "path": "harness/harness-src.tar.gz",
+      "sha256": "d50546ca8fb4928fa65ff5a79dd0c4329864bc113d0b015ed2cfce133fc5d7e8",
+      "size": 3483756
+    },
+    {
+      "path": "harness/harness-src.tar.gz.sha256",
+      "sha256": "9849995ec2b2f682265a78bdefc5b8f6ebd9935af29954f473a2df7c9b08d871",
+      "size": 85
+    }
+  ]
+}
